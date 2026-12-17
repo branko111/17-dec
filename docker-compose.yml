@@ -1,0 +1,19 @@
+services:
+  s111:
+    build: .
+    restart: unless-stopped
+    environment:
+      - BASE_URL=${BASE_URL:-https://b.s111.com}
+      - FREE_MODE=${FREE_MODE:-0}
+      - TRIAL_DAYS=${TRIAL_DAYS:-0}
+      - STRIPE_SECRET_KEY=${STRIPE_SECRET_KEY:-}
+      - STRIPE_PRICE_ID=${STRIPE_PRICE_ID:-}
+      - STRIPE_WEBHOOK_SECRET=${STRIPE_WEBHOOK_SECRET:-}
+      - GOOGLE_CLIENT_ID=${GOOGLE_CLIENT_ID:-}
+      - ICE_SERVERS=${ICE_SERVERS:-}
+    volumes:
+      - s111-data:/data
+    expose:
+      - "3000"
+volumes:
+  s111-data:

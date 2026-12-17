@@ -1,0 +1,10 @@
+{
+  "name": "s111",
+  "version": "1.0.0",
+  "private": true,
+  "description": "S111 - P2P city rooms (love, food, home, ride, services) for AU, UK, US",
+  "main": "server.js",
+  "engines": { "node": ">=22.13" },
+  "scripts": { "start": "node --no-warnings server.js", "dev": "FREE_MODE=1 node --no-warnings server.js" },
+  "dependencies": { "ws": "^8.18.0" }
+}
